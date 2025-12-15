@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../PetCare.Application/PetCare.Application.csproj" Id="066090d6-5712-4073-b893-2c6303be2e5c" />
+  <Project Path="../PetCare.Domain/PetCare.Domain.csproj" Id="4b0c4602-087d-414c-acdb-42ee2cb470c1" />
+  <Project Path="../PetCare.Infrastructure/PetCare.Infrastructure.csproj" Id="90aa2377-3b42-4020-b285-d92ad9c3accd" />
+  <Project Path="PetCare.API.csproj" />
+</Solution>
